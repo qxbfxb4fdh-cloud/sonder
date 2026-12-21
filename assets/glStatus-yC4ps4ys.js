@@ -1,0 +1,1 @@
+const r="sonder.gl";function e(){try{const t=localStorage.getItem(r);return t?JSON.parse(t):null}catch{return null}}function a(t,n){try{localStorage.setItem(r,JSON.stringify({state:t,reason:n?.slice(0,200),at:new Date().toISOString()}))}catch{}}function s(t){return t instanceof Error?t.message||t.name:typeof t=="string"?t:"unbekannter Fehler"}export{s as a,e as r,a as w};
